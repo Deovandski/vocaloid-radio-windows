@@ -1,11 +1,18 @@
 ## Vocaloid Radio Universal Windows App Source Code
 ![](/Documents/VocaloidRadioLogo.jpg)
 
+**This app is retired.** Its home is now [Vocaloid Radio Legacy](https://deovandski.github.io/Vocaloid-Radio-Legacy/): a website that remembers the Vocaloid Radio apps and still plays the radio, in the browser or as an installed app.
+
+- Website: https://deovandski.github.io/Vocaloid-Radio-Legacy/
+- Listen now: https://deovandski.github.io/Vocaloid-Radio-Legacy/radio/
+- Legacy repository (all the apps' original source code, 2013 to 2014): [Deovandski/Vocaloid-Radio-Legacy](https://github.com/Deovandski/Vocaloid-Radio-Legacy)
+- The Android app: [Deovandski/vocaloid-radio-android](https://github.com/Deovandski/vocaloid-radio-android)
+
+This repository stays as the Windows apps' own history. The Development Blog that held the EULA is no longer online.
+
+[Official Website of the radio](https://vocaloidradio.com/)
+
 Github releases will be used starting with version 4.3 and Release 4, for all previous versions please refer to the commits.
-
-For EULA and related information, please visit the [Development Blog](http://www.vocaloidradioapp.blogspot.com/)
-
-[Official Website](http://vocaloidradio.com/)
 
 ### Store Links
 
